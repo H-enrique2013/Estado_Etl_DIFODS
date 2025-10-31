@@ -1,0 +1,6 @@
+.env
+# Entorno virtual
+
+estadoetl/
+env/
+venv/
