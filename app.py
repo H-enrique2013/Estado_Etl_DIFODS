@@ -10,8 +10,10 @@ load_dotenv()
 app = Flask(__name__)
 
 # Leer URL desde .env
-SHEET_URL = os.getenv("SHEET_URL")
+sheet_id = os.getenv("SHEET_ID")
+gid = os.getenv("SHEET_GID")
 
+SHEET_URL  = f"https://docs.google.com/spreadsheets/d/{sheet_id}/gviz/tq?tqx=out:csv&gid={gid}"
 # ============================
 # FUNCIÓN: Cargar y transformar datos
 # ============================
