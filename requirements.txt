@@ -4,4 +4,4 @@ openai-whisper
 ffmpeg-python
 deepface
 opencv-python
-
+python-dotenv==1.0.1
